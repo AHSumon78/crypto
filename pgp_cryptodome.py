@@ -70,5 +70,5 @@ def pgp_system(message, sender_key, receiver_key):
 # --- Key Generation & Execution ---
 sender_key = RSA.generate(2048)
 receiver_key = RSA.generate(2048)
-
-pgp_system("hi", sender_key, receiver_key)
+text = input("Enter message: ")
+pgp_system(text, sender_key, receiver_key)
